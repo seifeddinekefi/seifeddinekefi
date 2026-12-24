@@ -151,7 +151,7 @@ PIC16F877-based reflex testing game simulated in Proteus ISIS.
 </td>
 <td width="50%">
 
-### ⚽ [Top Bins](https://github.com/seifeddinekefi/top-bins)
+### ⚽ [RAKCHA KOURAA](https://github.com/seifeddinekefi/top-bins)
 Bilingual (English / Arabic) football party games for groups of friends, on one device or in online rooms.
 
 **Features:** Real-time rooms for up to 8 players • QR code invites • Automatic reconnection • Mystery Star duel • Football quiz • Full RTL support
