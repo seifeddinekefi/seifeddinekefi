@@ -42,6 +42,7 @@ const seifeddine = {
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
@@ -148,7 +149,18 @@ PIC16F877-based reflex testing game simulated in Proteus ISIS.
 ![Proteus](https://img.shields.io/badge/Proteus-ISIS-1C79B3?style=flat-square)
 
 </td>
-<td width="50%"></td>
+<td width="50%">
+
+### ⚽ Top Bins
+Bilingual (English / Arabic) football party games for groups of friends, on one device or in online rooms.
+
+**Features:** Real-time rooms for up to 8 players • QR code invites • Automatic reconnection • Mystery Star duel • Football quiz • Full RTL support
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
+
+</td>
 </tr>
 </table>
 
