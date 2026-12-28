@@ -162,6 +162,22 @@ Bilingual (English / Arabic) football party games for groups of friends, on one 
 
 </td>
 </tr>
+<tr>
+<td colspan="2">
+
+### 📘 rivezli
+AI-powered revision website that turns course files into study material for exams. In development, private repository.
+
+**Features:** Chapter summaries linked to the source pages • Quizzes with double-checked answers • Timed mock exams based on past papers • Revision tracking • PDF, Word, PowerPoint & image upload • Module library by year of study
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+</td>
+</tr>
 </table>
 
 ---
